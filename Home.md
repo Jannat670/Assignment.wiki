@@ -11,7 +11,7 @@ Data can exist in a variety of forms -- as numbers or text on pieces of paper, a
 
 Q2: What is Database? 
 Answer:
-1)	 A database is an organized collection of data. It is the collection of schemes, tables, queries, reports, views and other objects.
+1)A database is an organized collection of data. It is the collection of schemes, tables, queries, reports, views and other objects.
 2)	A database is a collection of information that is organized so that it can easily be accessed, managed, and updated.
 Databases can be classified according to types of content:
 1.	Bibliographic
