@@ -29,5 +29,36 @@ The site of a distributed database may be spread over a large area connected via
 
 ![picture is not found](http://www.csee.umbc.edu/portal/help/oracle8/server.815/a67775/ch3_eva4.gif)
  
+### Q2: What is Advantages and Disadvantages of Centralized and Distributed Database?
+
+
+**Answer: **
+
+****Centralized Database:-****
+
+**Advantages:**
+
+
+Centralized databases have many advantage. Some of them are listed below:
+
+
+* Data integrity is maximized and data redundancy is minimized
+
+* Data security
+
+* Generally easier data portability and database administration
+
+* More cost effective than other types of database systems as labor, power supply and maintenance costs are  all       
+  minimized.           
+
+* Data kept in the same location is easier to be changed, re-organized, mirrored, or analyzed.
+
+* All the information can be accessed at the same time from the same location. 
+
+* Updates to any given set of data are immediately received by every end-user.
+
+
+**Disadvantages:**
+***
 
 
