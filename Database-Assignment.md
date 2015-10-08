@@ -81,7 +81,6 @@ Centralized databases also have a certain amount of limitations, such as those d
 
 **Advantages:**
 
-
-
-
+Local Control
+Reliability and Availability 
 
