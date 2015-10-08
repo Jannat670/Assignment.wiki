@@ -1,6 +1,6 @@
 # Assignment No.2 
 
-****Q1: What is Centralized and Distributed Database? ****
+**Q1: What is Centralized and Distributed Database? **
 
 
 **Answer:**
@@ -17,8 +17,14 @@
 
 
 
-(B) Distributed Database:-
+### (B) Distributed Database:-
  
- A type of database in which the database is stored on  physically across  computers or sites at different locations is known as distributed database. In a distributed database the computers are connected together by data  communication network.
+1) A type of database in which the database is stored on  physically across  computers or sites at different locations is known as distributed database. In a distributed database the computers are connected together by data  communication network.
 
-The site
+The site of a distributed database may be spread over a large area connected via a wide area network (WAN) or over a small area such as a building or a campus connected via local area network (LAN).   
+
+
+2) A distributed database is a database in which portions of the database are stored on multiple computers within a network. Users have access to the portion of the database at their location so that they can access the data relevant to their tasks without interfering with the work of others.
+
+
+
