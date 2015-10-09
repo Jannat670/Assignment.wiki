@@ -93,7 +93,8 @@ Centralized databases also have a certain amount of limitations, such as those d
 
 6) A distributed database is secure.
 
-Disadvantages of distributed database:
+
+**Disadvantages:**
 
 1) Since the data is accessed from a remote system, performance is reduced.
 
