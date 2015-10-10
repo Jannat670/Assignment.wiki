@@ -34,7 +34,7 @@ The site of a distributed database may be spread over a large area connected via
 
 **Answer: **
 
-****Centralized Database:-****
+### Centralized Database:-
 
 **Advantages:**
 
@@ -76,7 +76,8 @@ Centralized databases also have a certain amount of limitations, such as those d
 * Since there minimal to none data redundancy, if a set of data is unexpectedly lost it is very hard to retrieve 
   it back, and in most cases it would have to be done manually.
 
-****Distributed Database:-****
+
+### Distributed Database:-
 
 
 **Advantages:**
