@@ -45,5 +45,5 @@ EXPLAIN PLAN - explain access path to data
 
 LOCK TABLE - control concurrency
 
-Q4= Define Datatypes in  SQL?
+### Q4= Define Datatypes in  SQL?
 
