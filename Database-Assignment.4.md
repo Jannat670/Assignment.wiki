@@ -47,3 +47,9 @@ LOCK TABLE - control concurrency
 
 ### Q4= Define Datatypes in  SQL?
 
+The following is a list of datatypes available in MySQL, which includes string, numeric, date/time, and large object datatypes.
+
+STRING DATATYPES
+
+The following are the String Datatypes in MySQL:
+
