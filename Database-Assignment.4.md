@@ -49,37 +49,54 @@ LOCK TABLE - control concurrency
 
 The following is a list of datatypes available in MySQL, which includes string, numeric, date/time, and large object datatypes.
 
-STRING DATATYPES
+**STRING DATATYPES**
 
 The following are the String Datatypes in MySQL:
 
-CHAR
-VARCHAR
-TINYTEXT 
-TEXT
-MEDIUMTEXT
-LONGTEXT
-BINARY
-VARBINARY
+* CHAR
+* VARCHAR
+* TINYTEXT 
+* TEXT
+* MEDIUMTEXT
+* LONGTEXT
+* BINARY
+* VARBINARY
 
-NUMERIC DATATYPES
+**NUMERIC DATATYPES**
 
 The following are the Numeric Datatypes in MySQL:
-BIT
-TINYINT
-SMALLINT
-MEDIUMINT
-INT
-INTEGER
-BIGINT
-DECIMAL
-DEC
-NUMERIC
-FIXED
-FLOAT
-	
- 
+* BIT
+* TINYINT
+* SMALLINT
+* MEDIUMINT
+* INT
+* INTEGER
+* BIGINT
+* DECIMAL
+* DEC
+* NUMERIC
+* FIXED
+* FLOAT
+* DOUBLE
+* DOUBLE PRECISION
+* REAL
 
+**DATE/TIME DATATYPES**
 
+The following are the Date/Time Datatypes in MySQL:	
 
+* DATE
+* DATETIME
+* TIMESTAMP 
+* TIME
+* YEAR
+
+**LARGE OBJECT (LOB) DATATYPES**
+
+The following are the LOB Datatypes in MySQL:
+
+* TINYBLOB
+* BLOB
+* MEDIUMBLOB
+* LONGTEXT
 
